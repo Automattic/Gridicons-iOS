@@ -2,7 +2,7 @@
 
 source 'https://rubygems.org'
 
-gem 'fastlane', '~> 2.242'
+gem 'fastlane', '~> 2.243'
 gem 'rake', '~> 13'
 gem 'rubocop', '~> 1.93'
 gem 'rubocop-rake', '~> 0.7.1'
